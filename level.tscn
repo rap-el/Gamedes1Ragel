@@ -1,0 +1,29 @@
+[gd_scene load_steps=7 format=3 uid="uid://dfy75wu2w3bsk"]
+
+[ext_resource type="Texture2D" uid="uid://tmh12opbbwxc" path="res://back.png" id="1_u52ul"]
+[ext_resource type="PackedScene" uid="uid://d1mwfqycs30tm" path="res://player.tscn" id="2_vonw3"]
+[ext_resource type="PackedScene" uid="uid://cfg348dtuorm3" path="res://book.tscn" id="3_0b4ue"]
+[ext_resource type="Script" uid="uid://hytc8e52snkk" path="res://player.gd" id="3_f2txt"]
+[ext_resource type="PackedScene" uid="uid://oghg7fxeec4c" path="res://enemy.tscn" id="3_oi3di"]
+[ext_resource type="Script" uid="uid://jgy1gsvtjvlw" path="res://book.gd" id="5_1ainy"]
+
+[node name="level" type="Node2D"]
+
+[node name="Back" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(897, 223)
+scale = Vector2(0.62525, 0.611806)
+texture = ExtResource("1_u52ul")
+
+[node name="Player" parent="." instance=ExtResource("2_vonw3")]
+texture_filter = 1
+position = Vector2(29, 12)
+script = ExtResource("3_f2txt")
+
+[node name="book" parent="." instance=ExtResource("3_0b4ue")]
+texture_filter = 1
+position = Vector2(-44, 393)
+script = ExtResource("5_1ainy")
+
+[node name="Enemy" parent="." instance=ExtResource("3_oi3di")]
+position = Vector2(14, -2)

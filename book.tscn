@@ -1,0 +1,92 @@
+[gd_scene load_steps=13 format=3 uid="uid://cfg348dtuorm3"]
+
+[ext_resource type="Texture2D" uid="uid://ba7wi5nqas07n" path="res://Girl_1/Book.png" id="1_kh36y"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y0hms"]
+atlas = ExtResource("1_kh36y")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fijbg"]
+atlas = ExtResource("1_kh36y")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f0xhj"]
+atlas = ExtResource("1_kh36y")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3r6c0"]
+atlas = ExtResource("1_kh36y")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xeei7"]
+atlas = ExtResource("1_kh36y")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rm7y6"]
+atlas = ExtResource("1_kh36y")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7wrkw"]
+atlas = ExtResource("1_kh36y")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gw1ob"]
+atlas = ExtResource("1_kh36y")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tt8fr"]
+atlas = ExtResource("1_kh36y")
+region = Rect2(512, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_37pi6"]
+atlas = ExtResource("1_kh36y")
+region = Rect2(576, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cdt36"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y0hms")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fijbg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f0xhj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3r6c0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xeei7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rm7y6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7wrkw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gw1ob")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tt8fr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_37pi6")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="book" type="Node2D"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D"]
+position = Vector2(399, 412.5)
+scale = Vector2(6.1875, 5.20313)
+sprite_frames = SubResource("SpriteFrames_cdt36")
